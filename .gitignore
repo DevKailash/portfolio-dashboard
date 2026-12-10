@@ -1,0 +1,6 @@
+node_modules
+dist
+/resume.pdf
+/resume-previous.pdf
+/app.js
+/styles.css
