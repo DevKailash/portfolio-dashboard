@@ -10,7 +10,15 @@ Built with React, TypeScript, Vite, and CSS. The interface supports responsive l
 
 ## Run locally
 
+To review the portfolio locally:
+
 ```bash
 npm install
 npm run dev
 ```
+
+## Copyright and use
+
+© 2026 Kailash N. All rights reserved.
+
+The original source code, design, and personal content in this portfolio may not be reused, modified, or redistributed without prior written permission, except as allowed by applicable law or GitHub's Terms of Service. Third-party libraries, fonts, and other assets remain subject to their respective licenses.
