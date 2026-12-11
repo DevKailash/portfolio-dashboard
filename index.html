@@ -1,1 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="description" content="Kailash N — frontend engineer and specialization lead."/><link rel="icon" href="data:,"/><title>Kailash N | Frontend Engineer</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<style>html{background:#101010}html[data-theme="light"]{background:#f8f9fb}</style>
+<script>
+  // Set the theme before the app or its styles are painted.
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('portfolio-theme'); } catch (error) { /* Use the system preference. */ }
+    var theme = saved === 'light' || saved === 'dark' ? saved : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    document.documentElement.dataset.theme = theme;
+  })();
+</script><meta name="description" content="Kailash N — frontend engineer and specialization lead."/><link rel="icon" href="data:,"/><title>Kailash N | Frontend Engineer</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
