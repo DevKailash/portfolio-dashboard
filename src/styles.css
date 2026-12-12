@@ -77,3 +77,18 @@ body{background:var(--canvas);color:var(--ink);font-size:16px}
 
 /* Company links sit beside their heading, with quiet theme-aware controls. */
 .role-heading{display:flex;align-items:center;flex-wrap:wrap;column-gap:8px;min-width:0}.role-heading h2{min-width:0}.company-links{display:inline-flex;align-items:center;gap:2px}.company-links a{width:34px;height:34px;display:inline-grid;place-items:center;border-radius:50%;color:var(--muted);transition:background-color .16s ease,color .16s ease}.company-links a:hover{background:var(--hover);color:var(--ink)}@media(max-width:767px){.company-links a{width:40px;height:40px}}
+
+/* Keep keyboard targets visible beneath the sticky header. */
+html{scroll-padding-top:80px} :focus-visible{scroll-margin-top:80px}.detail-page .back{color:var(--muted)}
+
+.collapsed-theme-label{display:none}.collapsed .theme-control .collapsed-theme-label{display:block}@media(max-width:760px){.collapsed .theme-control .collapsed-theme-label{display:none}}
+
+/* Visible, theme-aware keyboard focus without changing control dimensions. */
+:root,:root[data-theme="light"]{--focus:var(--icon)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.nav-item:focus-visible,.sidebar-links a:focus-visible,.project-row:focus-visible,.brand-link:focus-visible,.theme-control:focus-visible,.icon-button:focus-visible,.top-resume:focus-visible,.subtle-button:focus-visible,.copy-email:focus-visible,.company-links a:focus-visible,.contact-social-card:focus-visible{outline-offset:-2px}
+.brand-link{border-radius:10px}.text-link,.detail-page .back,.earlier-work-link{border-radius:5px}
+.skip{top:12px;left:12px;transform:translateY(-200%);padding:10px 14px;border-radius:12px;background:var(--surface);color:var(--ink);box-shadow:0 4px 16px #0003}
+.skip:focus{top:12px;transform:none}
+.skip:focus-visible{outline-offset:-2px}
+@media(forced-colors:active){a:focus-visible,button:focus-visible,.theme-option:has(input:focus-visible){outline-color:Highlight}}
