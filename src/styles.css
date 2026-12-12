@@ -86,7 +86,7 @@ html{scroll-padding-top:80px} :focus-visible{scroll-margin-top:80px}.detail-page
 /* Visible, theme-aware keyboard focus without changing control dimensions. */
 :root,:root[data-theme="light"]{--focus:var(--icon)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
-.nav-item:focus-visible,.sidebar-links a:focus-visible,.project-row:focus-visible,.brand-link:focus-visible,.theme-control:focus-visible,.icon-button:focus-visible,.top-resume:focus-visible,.subtle-button:focus-visible,.copy-email:focus-visible,.company-links a:focus-visible,.contact-social-card:focus-visible{outline-offset:-2px}
+.nav-item:focus-visible,.sidebar-links a:focus-visible,.project-row:focus-visible,.theme-control:focus-visible,.icon-button:focus-visible,.top-resume:focus-visible,.subtle-button:focus-visible,.copy-email:focus-visible,.company-links a:focus-visible,.contact-social-card:focus-visible{outline-offset:-2px}
 .brand-link{border-radius:10px}.text-link,.detail-page .back,.earlier-work-link{border-radius:5px}
 .skip{top:12px;left:12px;transform:translateY(-200%);padding:10px 14px;border-radius:12px;background:var(--surface);color:var(--ink);box-shadow:0 4px 16px #0003}
 .skip:focus{top:12px;transform:none}
